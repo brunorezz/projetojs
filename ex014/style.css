@@ -1,0 +1,35 @@
+body {
+    background-color: #1a1a1a;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    color: #d6a9ff;
+    margin: 20px;
+}
+
+header {
+    width: 500px;
+    text-align: center;
+    margin: auto;
+}
+
+section {
+    background-color: #353535;
+    color: #e4c6ff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.486);
+}
+
+div{
+    text-align: center;
+    padding: 10px;
+}
+
+footer {
+    width: 500px;
+    text-align: center;
+    margin: auto;
+    font-style: italic;
+}
